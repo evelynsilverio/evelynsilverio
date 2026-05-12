@@ -1,7 +1,7 @@
 # ✨ Hola, soy Evelyn ✨
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingeniería+en+Desarrollo+de+Software;Desarrolladora+Web+y+Backend" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingeniería+en+Software;Desarrolladora+Web+y+Backend" alt="Typing SVG" />
 </p>
 
 ---
