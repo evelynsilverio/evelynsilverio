@@ -10,14 +10,12 @@
 
 💻 Actualmente aprendiendo y desarrollando proyectos con:
 
-- PHP
-- MySQL
-- JavaScript
+
 - Python
 - JWT
 - APIs
 
-🎓 Estudiante de Ingeniería en Sistemas.
+🎓 Estudiante de Ingeniería en Desarrollo de Software.
 
 ✨ Me gusta crear proyectos visuales, dinámicos y funcionales.
 
