@@ -1,8 +1,3 @@
-<!--
-  Profile README for github.com/evelynsilverio
-  Colócalo en el repositorio llamado exactamente: evelynsilverio/evelynsilverio
--->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E0B33,50:5B21B6,100:C084FC&height=230&section=header&text=Evelyn%20Silverio&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Ingenier%C3%ADa%20de%20Software%20%" width="100%" alt="Banner" />
