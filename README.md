@@ -71,12 +71,12 @@ Actualmente sigo aprendiendo y practicando tanto frontend como backend, buscando
 ## `04` · Actividad en GitHub 💜
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=evelynsilverio&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=7C3AED&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=evelynsilverio&hide_border=true&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=C084FC&sideNums=C084FC&dates=9CA3AF" alt="Racha de contribuciones" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=evelynsilverio&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=7C3AED&include_all_commits=true&count_private=true" alt="" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=evelynsilverio&hide_border=true&background=0D1117&ring=C084FC&fire=A855F7&currStreakLabel=E9D5FF&sideLabels=E9D5FF&currStreakNum=C084FC&sideNums=C084FC&dates=9CA3AF" alt= />
 </div>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evelynsilverio&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF&langs_count=8" alt="Lenguajes más usados" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evelynsilverio&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF&langs_count=8" alt="" />
 </div>
 
 <div align="center">
